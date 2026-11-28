@@ -1,0 +1,721 @@
+{
+  "overview": {
+    "totalPostings": 500,
+    "totalVacancies": 3273,
+    "uniqueJobRoles": 12,
+    "uniqueCompaniesCount": 10,
+    "uniqueLocationsCount": 8,
+    "uniqueIndustriesCount": 8
+  },
+  "salaryKPIs": {
+    "overallAvg": 9.19,
+    "overallMax": 28.8,
+    "overallMin": 2.7,
+    "median": 7.13
+  },
+  "roleDemand": [
+    {
+      "role": "Digital Marketing Analyst",
+      "count": 50,
+      "pct": "10.00"
+    },
+    {
+      "role": "Software Developer",
+      "count": 47,
+      "pct": "9.40"
+    },
+    {
+      "role": "Business Analyst",
+      "count": 46,
+      "pct": "9.20"
+    },
+    {
+      "role": "DevOps Engineer",
+      "count": 45,
+      "pct": "9.00"
+    },
+    {
+      "role": "Full Stack Developer",
+      "count": 45,
+      "pct": "9.00"
+    },
+    {
+      "role": "Cloud Engineer",
+      "count": 43,
+      "pct": "8.60"
+    },
+    {
+      "role": "Data Scientist",
+      "count": 41,
+      "pct": "8.20"
+    },
+    {
+      "role": "UI/UX Designer",
+      "count": 40,
+      "pct": "8.00"
+    },
+    {
+      "role": "Cybersecurity Analyst",
+      "count": 38,
+      "pct": "7.60"
+    },
+    {
+      "role": "Data Analyst",
+      "count": 38,
+      "pct": "7.60"
+    },
+    {
+      "role": "Database Administrator",
+      "count": 34,
+      "pct": "6.80"
+    },
+    {
+      "role": "AI/ML Engineer",
+      "count": 33,
+      "pct": "6.60"
+    }
+  ],
+  "salaryByRole": [
+    {
+      "role": "DevOps Engineer",
+      "avg": 12.18,
+      "min": 3.95,
+      "max": 23.45,
+      "count": 45
+    },
+    {
+      "role": "AI/ML Engineer",
+      "avg": 10.69,
+      "min": 4.85,
+      "max": 23.950000000000003,
+      "count": 33
+    },
+    {
+      "role": "Cloud Engineer",
+      "avg": 9.87,
+      "min": 3.8,
+      "max": 23,
+      "count": 43
+    },
+    {
+      "role": "Full Stack Developer",
+      "avg": 9.45,
+      "min": 3.3,
+      "max": 20.25,
+      "count": 45
+    },
+    {
+      "role": "Data Scientist",
+      "avg": 9.16,
+      "min": 4.2,
+      "max": 23.5,
+      "count": 41
+    },
+    {
+      "role": "Data Analyst",
+      "avg": 8.95,
+      "min": 3.55,
+      "max": 20.75,
+      "count": 38
+    },
+    {
+      "role": "Software Developer",
+      "avg": 8.78,
+      "min": 3.25,
+      "max": 18.75,
+      "count": 47
+    },
+    {
+      "role": "Database Administrator",
+      "avg": 8.74,
+      "min": 3.3,
+      "max": 19.7,
+      "count": 34
+    },
+    {
+      "role": "Digital Marketing Analyst",
+      "avg": 8.62,
+      "min": 3.15,
+      "max": 20.299999999999997,
+      "count": 50
+    },
+    {
+      "role": "Cybersecurity Analyst",
+      "avg": 8.46,
+      "min": 3.55,
+      "max": 22.2,
+      "count": 38
+    },
+    {
+      "role": "Business Analyst",
+      "avg": 8.17,
+      "min": 3.3,
+      "max": 18.65,
+      "count": 46
+    },
+    {
+      "role": "UI/UX Designer",
+      "avg": 7.29,
+      "min": 3.2,
+      "max": 20.35,
+      "count": 40
+    }
+  ],
+  "skillsTop20": [
+    {
+      "skill": "SQL",
+      "count": 230,
+      "pct": "46.00"
+    },
+    {
+      "skill": "Python",
+      "count": 167,
+      "pct": "33.40"
+    },
+    {
+      "skill": "Linux",
+      "count": 127,
+      "pct": "25.40"
+    },
+    {
+      "skill": "Communication",
+      "count": 107,
+      "pct": "21.40"
+    },
+    {
+      "skill": "Excel",
+      "count": 103,
+      "pct": "20.60"
+    },
+    {
+      "skill": "Power BI",
+      "count": 73,
+      "pct": "14.60"
+    },
+    {
+      "skill": "AWS",
+      "count": 68,
+      "pct": "13.60"
+    },
+    {
+      "skill": "Kubernetes",
+      "count": 67,
+      "pct": "13.40"
+    },
+    {
+      "skill": "Docker",
+      "count": 65,
+      "pct": "13.00"
+    },
+    {
+      "skill": "Networking",
+      "count": 63,
+      "pct": "12.60"
+    },
+    {
+      "skill": "Statistics",
+      "count": 62,
+      "pct": "12.40"
+    },
+    {
+      "skill": "Machine Learning",
+      "count": 62,
+      "pct": "12.40"
+    },
+    {
+      "skill": "TensorFlow",
+      "count": 59,
+      "pct": "11.80"
+    },
+    {
+      "skill": "Java",
+      "count": 43,
+      "pct": "8.60"
+    },
+    {
+      "skill": "Content Strategy",
+      "count": 43,
+      "pct": "8.60"
+    },
+    {
+      "skill": "REST APIs",
+      "count": 42,
+      "pct": "8.40"
+    },
+    {
+      "skill": "Google Analytics",
+      "count": 42,
+      "pct": "8.40"
+    },
+    {
+      "skill": "Agile",
+      "count": 42,
+      "pct": "8.40"
+    },
+    {
+      "skill": "React",
+      "count": 41,
+      "pct": "8.20"
+    },
+    {
+      "skill": "SEO",
+      "count": 40,
+      "pct": "8.00"
+    }
+  ],
+  "skillsFromSheet": [
+    {
+      "Skill": "SQL",
+      "Job_Postings_Requiring_Skill": "88",
+      "Share_of_Yearly_Postings_%": "45.8"
+    },
+    {
+      "Skill": "SQL",
+      "Job_Postings_Requiring_Skill": "73",
+      "Share_of_Yearly_Postings_%": "46.5"
+    },
+    {
+      "Skill": "SQL",
+      "Job_Postings_Requiring_Skill": "69",
+      "Share_of_Yearly_Postings_%": "45.7"
+    },
+    {
+      "Skill": "Python",
+      "Job_Postings_Requiring_Skill": "61",
+      "Share_of_Yearly_Postings_%": "31.8"
+    },
+    {
+      "Skill": "Python",
+      "Job_Postings_Requiring_Skill": "60",
+      "Share_of_Yearly_Postings_%": "38.2"
+    },
+    {
+      "Skill": "Linux",
+      "Job_Postings_Requiring_Skill": "47",
+      "Share_of_Yearly_Postings_%": "29.9"
+    },
+    {
+      "Skill": "Python",
+      "Job_Postings_Requiring_Skill": "46",
+      "Share_of_Yearly_Postings_%": "30.5"
+    },
+    {
+      "Skill": "Communication",
+      "Job_Postings_Requiring_Skill": "46",
+      "Share_of_Yearly_Postings_%": "24"
+    },
+    {
+      "Skill": "Linux",
+      "Job_Postings_Requiring_Skill": "45",
+      "Share_of_Yearly_Postings_%": "23.4"
+    },
+    {
+      "Skill": "Excel",
+      "Job_Postings_Requiring_Skill": "38",
+      "Share_of_Yearly_Postings_%": "19.8"
+    }
+  ],
+  "yearlyTrends": [
+    {
+      "year": "2023",
+      "postings": 157,
+      "vacancies": 1017,
+      "avgSalary": 9.68,
+      "avgMinSal": 7.86,
+      "avgMaxSal": 11.5
+    },
+    {
+      "year": "2024",
+      "postings": 151,
+      "vacancies": 983,
+      "avgSalary": 9.1,
+      "avgMinSal": 7.47,
+      "avgMaxSal": 10.73
+    },
+    {
+      "year": "2025",
+      "postings": 192,
+      "vacancies": 1273,
+      "avgSalary": 8.86,
+      "avgMinSal": 7.3,
+      "avgMaxSal": 10.43
+    }
+  ],
+  "workMode": [
+    {
+      "mode": "On-site",
+      "count": 176,
+      "pct": 35.2
+    },
+    {
+      "mode": "Remote",
+      "count": 163,
+      "pct": 32.6
+    },
+    {
+      "mode": "Hybrid",
+      "count": 161,
+      "pct": 32.2
+    }
+  ],
+  "expLevel": [
+    {
+      "level": "Junior",
+      "count": 154,
+      "pct": 30.8
+    },
+    {
+      "level": "Mid Level",
+      "count": 143,
+      "pct": 28.6
+    },
+    {
+      "level": "Entry Level",
+      "count": 123,
+      "pct": 24.6
+    },
+    {
+      "level": "Senior",
+      "count": 80,
+      "pct": 16
+    }
+  ],
+  "industry": [
+    {
+      "industry": "IT Services",
+      "count": 126,
+      "pct": 25.2
+    },
+    {
+      "industry": "Cloud & Infrastructure",
+      "count": 88,
+      "pct": 17.6
+    },
+    {
+      "industry": "IT & Analytics",
+      "count": 79,
+      "pct": 15.8
+    },
+    {
+      "industry": "Marketing",
+      "count": 50,
+      "pct": 10
+    },
+    {
+      "industry": "Business & Consulting",
+      "count": 46,
+      "pct": 9.2
+    },
+    {
+      "industry": "Design",
+      "count": 40,
+      "pct": 8
+    },
+    {
+      "industry": "Cybersecurity",
+      "count": 38,
+      "pct": 7.6
+    },
+    {
+      "industry": "AI & Machine Learning",
+      "count": 33,
+      "pct": 6.6
+    }
+  ],
+  "location": [
+    {
+      "location": "Delhi NCR",
+      "count": 73,
+      "pct": 14.6
+    },
+    {
+      "location": "Mumbai",
+      "count": 70,
+      "pct": 14
+    },
+    {
+      "location": "Chennai",
+      "count": 67,
+      "pct": 13.4
+    },
+    {
+      "location": "Kolkata",
+      "count": 62,
+      "pct": 12.4
+    },
+    {
+      "location": "Pune",
+      "count": 62,
+      "pct": 12.4
+    },
+    {
+      "location": "Bengaluru",
+      "count": 61,
+      "pct": 12.2
+    },
+    {
+      "location": "Remote",
+      "count": 54,
+      "pct": 10.8
+    },
+    {
+      "location": "Hyderabad",
+      "count": 51,
+      "pct": 10.2
+    }
+  ],
+  "careerDemandSheet": [
+    {
+      "Job_Role": "Digital Marketing Analyst",
+      "Job_Postings": "19",
+      "Average_Min_Salary_LPA": "6.78",
+      "Average_Max_Salary_LPA": "9.51",
+      "Total_Vacancies": "140"
+    },
+    {
+      "Job_Role": "Cloud Engineer",
+      "Job_Postings": "19",
+      "Average_Min_Salary_LPA": "8.27",
+      "Average_Max_Salary_LPA": "11.83",
+      "Total_Vacancies": "136"
+    },
+    {
+      "Job_Role": "UI/UX Designer",
+      "Job_Postings": "19",
+      "Average_Min_Salary_LPA": "6.65",
+      "Average_Max_Salary_LPA": "9.35",
+      "Total_Vacancies": "108"
+    },
+    {
+      "Job_Role": "Full Stack Developer",
+      "Job_Postings": "18",
+      "Average_Min_Salary_LPA": "7.99",
+      "Average_Max_Salary_LPA": "11.85",
+      "Total_Vacancies": "128"
+    },
+    {
+      "Job_Role": "Digital Marketing Analyst",
+      "Job_Postings": "18",
+      "Average_Min_Salary_LPA": "6.79",
+      "Average_Max_Salary_LPA": "9.859999999999999",
+      "Total_Vacancies": "134"
+    },
+    {
+      "Job_Role": "Software Developer",
+      "Job_Postings": "18",
+      "Average_Min_Salary_LPA": "5.88",
+      "Average_Max_Salary_LPA": "8.31",
+      "Total_Vacancies": "132"
+    },
+    {
+      "Job_Role": "Business Analyst",
+      "Job_Postings": "17",
+      "Average_Min_Salary_LPA": "6.4",
+      "Average_Max_Salary_LPA": "9.31",
+      "Total_Vacancies": "116"
+    },
+    {
+      "Job_Role": "DevOps Engineer",
+      "Job_Postings": "17",
+      "Average_Min_Salary_LPA": "7.34",
+      "Average_Max_Salary_LPA": "10.12",
+      "Total_Vacancies": "97"
+    },
+    {
+      "Job_Role": "Full Stack Developer",
+      "Job_Postings": "17",
+      "Average_Min_Salary_LPA": "7.38",
+      "Average_Max_Salary_LPA": "10.86",
+      "Total_Vacancies": "124"
+    },
+    {
+      "Job_Role": "Software Developer",
+      "Job_Postings": "16",
+      "Average_Min_Salary_LPA": "8.720000000000001",
+      "Average_Max_Salary_LPA": "13.05",
+      "Total_Vacancies": "125"
+    },
+    {
+      "Job_Role": "Business Analyst",
+      "Job_Postings": "16",
+      "Average_Min_Salary_LPA": "7.31",
+      "Average_Max_Salary_LPA": "10.25",
+      "Total_Vacancies": "101"
+    },
+    {
+      "Job_Role": "Data Scientist",
+      "Job_Postings": "16",
+      "Average_Min_Salary_LPA": "8.050000000000001",
+      "Average_Max_Salary_LPA": "11.23",
+      "Total_Vacancies": "114"
+    },
+    {
+      "Job_Role": "Cloud Engineer",
+      "Job_Postings": "15",
+      "Average_Min_Salary_LPA": "8.41",
+      "Average_Max_Salary_LPA": "12.25",
+      "Total_Vacancies": "101"
+    },
+    {
+      "Job_Role": "Cybersecurity Analyst",
+      "Job_Postings": "15",
+      "Average_Min_Salary_LPA": "8.33",
+      "Average_Max_Salary_LPA": "11.82",
+      "Total_Vacancies": "104"
+    },
+    {
+      "Job_Role": "Data Analyst",
+      "Job_Postings": "15",
+      "Average_Min_Salary_LPA": "6.47",
+      "Average_Max_Salary_LPA": "9.49",
+      "Total_Vacancies": "88"
+    },
+    {
+      "Job_Role": "AI/ML Engineer",
+      "Job_Postings": "15",
+      "Average_Min_Salary_LPA": "8.449999999999999",
+      "Average_Max_Salary_LPA": "12.1",
+      "Total_Vacancies": "89"
+    },
+    {
+      "Job_Role": "Data Scientist",
+      "Job_Postings": "14",
+      "Average_Min_Salary_LPA": "7.28",
+      "Average_Max_Salary_LPA": "10.48",
+      "Total_Vacancies": "79"
+    },
+    {
+      "Job_Role": "DevOps Engineer",
+      "Job_Postings": "14",
+      "Average_Min_Salary_LPA": "11.03",
+      "Average_Max_Salary_LPA": "16.82",
+      "Total_Vacancies": "77"
+    },
+    {
+      "Job_Role": "DevOps Engineer",
+      "Job_Postings": "14",
+      "Average_Min_Salary_LPA": "11.92",
+      "Average_Max_Salary_LPA": "17.31",
+      "Total_Vacancies": "81"
+    },
+    {
+      "Job_Role": "Cybersecurity Analyst",
+      "Job_Postings": "14",
+      "Average_Min_Salary_LPA": "7.27",
+      "Average_Max_Salary_LPA": "10.63",
+      "Total_Vacancies": "95"
+    },
+    {
+      "Job_Role": "Business Analyst",
+      "Job_Postings": "13",
+      "Average_Min_Salary_LPA": "6.31",
+      "Average_Max_Salary_LPA": "9.35",
+      "Total_Vacancies": "84"
+    },
+    {
+      "Job_Role": "Digital Marketing Analyst",
+      "Job_Postings": "13",
+      "Average_Min_Salary_LPA": "8.119999999999999",
+      "Average_Max_Salary_LPA": "11.35",
+      "Total_Vacancies": "96"
+    },
+    {
+      "Job_Role": "Database Administrator",
+      "Job_Postings": "13",
+      "Average_Min_Salary_LPA": "6.63",
+      "Average_Max_Salary_LPA": "9.380000000000001",
+      "Total_Vacancies": "85"
+    },
+    {
+      "Job_Role": "Software Developer",
+      "Job_Postings": "13",
+      "Average_Min_Salary_LPA": "7",
+      "Average_Max_Salary_LPA": "10.01",
+      "Total_Vacancies": "77"
+    },
+    {
+      "Job_Role": "Data Analyst",
+      "Job_Postings": "12",
+      "Average_Min_Salary_LPA": "8.83",
+      "Average_Max_Salary_LPA": "12.82",
+      "Total_Vacancies": "70"
+    },
+    {
+      "Job_Role": "Database Administrator",
+      "Job_Postings": "11",
+      "Average_Min_Salary_LPA": "8.26",
+      "Average_Max_Salary_LPA": "12.21",
+      "Total_Vacancies": "73"
+    },
+    {
+      "Job_Role": "UI/UX Designer",
+      "Job_Postings": "11",
+      "Average_Min_Salary_LPA": "5.11",
+      "Average_Max_Salary_LPA": "7.36",
+      "Total_Vacancies": "67"
+    },
+    {
+      "Job_Role": "Data Analyst",
+      "Job_Postings": "11",
+      "Average_Min_Salary_LPA": "6.86",
+      "Average_Max_Salary_LPA": "9.57",
+      "Total_Vacancies": "70"
+    },
+    {
+      "Job_Role": "Data Scientist",
+      "Job_Postings": "11",
+      "Average_Min_Salary_LPA": "7.04",
+      "Average_Max_Salary_LPA": "10.59",
+      "Total_Vacancies": "51"
+    },
+    {
+      "Job_Role": "AI/ML Engineer",
+      "Job_Postings": "10",
+      "Average_Min_Salary_LPA": "8.039999999999999",
+      "Average_Max_Salary_LPA": "11.87",
+      "Total_Vacancies": "67"
+    },
+    {
+      "Job_Role": "Full Stack Developer",
+      "Job_Postings": "10",
+      "Average_Min_Salary_LPA": "7.56",
+      "Average_Max_Salary_LPA": "10.8",
+      "Total_Vacancies": "56"
+    },
+    {
+      "Job_Role": "UI/UX Designer",
+      "Job_Postings": "10",
+      "Average_Min_Salary_LPA": "5.8",
+      "Average_Max_Salary_LPA": "8.369999999999999",
+      "Total_Vacancies": "62"
+    },
+    {
+      "Job_Role": "Database Administrator",
+      "Job_Postings": "10",
+      "Average_Min_Salary_LPA": "6.75",
+      "Average_Max_Salary_LPA": "9.369999999999999",
+      "Total_Vacancies": "58"
+    },
+    {
+      "Job_Role": "Cloud Engineer",
+      "Job_Postings": "9",
+      "Average_Min_Salary_LPA": "7.23",
+      "Average_Max_Salary_LPA": "10.28",
+      "Total_Vacancies": "59"
+    },
+    {
+      "Job_Role": "Cybersecurity Analyst",
+      "Job_Postings": "9",
+      "Average_Min_Salary_LPA": "4.23",
+      "Average_Max_Salary_LPA": "5.77",
+      "Total_Vacancies": "68"
+    },
+    {
+      "Job_Role": "AI/ML Engineer",
+      "Job_Postings": "8",
+      "Average_Min_Salary_LPA": "10.11",
+      "Average_Max_Salary_LPA": "14.7",
+      "Total_Vacancies": "61"
+    }
+  ]
+}
